@@ -5,7 +5,6 @@ const nextConfig: NextConfig = {
   allowedDevOrigins: [
     "192.168.1.6", // Replace with your computer's local IP
   ],
-  output:"export",
   experimental: {
     agentFeedback: true,
   },
