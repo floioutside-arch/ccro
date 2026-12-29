@@ -15,6 +15,7 @@ import {
   Info,
   Sparkles,
   ShieldCheck,
+  Church,
 } from "lucide-react"
 
 import {
@@ -36,8 +37,22 @@ type RequirementsType = {
 }
 
 const requirements: RequirementsType[] = [
+   {
+    Title: "Normal Birth Registration - Timely",
+    Description: "Documentary requirements for the timely registration of birth.",
+    Category: "Birth Registration",
+    Icon: Baby,
+    Color: "blue",
+    Requirements: [
+      "3-4 Original Copies of Unregistered Birth Certificates",
+      "Affidavit of Acknowledgment (Not Married Parents, Signed by the father, At the Back of the Birth Certificate)",
+      "Affidavit to Use the Surname of the Father (Not Married Parents, Signed by the mother)",
+      "Certificate of Registration (Not Married Parents)",
+      "Parents Identification Cards",
+    ],
+  },
   {
-    Title: "Normal Late Birth Registration",
+    Title: "Normal Birth Registration - Late",
     Description: "Documentary requirements for the late registration of birth.",
     Category: "Birth Registration",
     Icon: Baby,
@@ -112,6 +127,17 @@ const requirements: RequirementsType[] = [
       "Marriage Certificate",
       "Church Certification",
       "IDs",
+    ],
+  },
+  {
+    Title: "Death Registration",
+    Description: "Requirements for timely registration of death.",
+    Category: "Death Registration",
+    Icon: Church,
+    Color: "blue",
+    Requirements: [
+      "3-4 Original Copies of Unregistered Death Certificates (Signed by the Doctor and Embalmer, if applicable)",
+      "Information of Cremation or Burial",
     ],
   },
   {

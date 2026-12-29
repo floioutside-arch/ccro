@@ -118,6 +118,26 @@ Consequently, applicants may encounter additional document verification, stricte
 
 These measures are intended to protect the integrity of official civil registry records and ensure that registrations comply with applicable laws and regulations.`,
     },
+    {
+      Title: "Can I register a birth if I didn't born in this city/municipality?",
+      Category: "Policies and Requirements",
+      Icon: ShieldCheck,
+      Answer: `Yes. You may apply for Out-of-Town Birth Registration at our office even if you were born in another city or municipality.
+
+Please note that the process may take longer because our office will prepare and process the necessary documents, which will then be forwarded by mail to the Local Civil Registry Office of the city or municipality where you were born for registration.
+
+The processing time depends on the receiving Local Civil Registry Office and the mailing process.`,
+    },
+    {
+      Title: "What is the prescribed period for registering vital events before they are considered late registrations?",
+      Category: "Policies and Requirements",
+      Icon: Clock,
+      Answer: `The registration deadlines for vital events are as follows:
+- Birth Registration: Within 30 days from the date of birth.
+- Death Registration: Within 30 days from the date of death.
+- Marriage Registration: Within 15 days from the date of marriage.
+Please ensure that all vital events are registered within the prescribed period to avoid late registration and additional requirements.`,
+    },
   ]
 
   const [search, setSearch] = useState("")
