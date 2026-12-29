@@ -47,7 +47,7 @@ export default function Page() {
     { Title: "Legal Instruments", Fee: "250.00 - ₱300.00", Category: "Others" },
 
     { Title: "Certified True Copy", Fee: "200.00", Category: "Certifications and Copies" },
-    { Title: "Certified True Copy and Machine Copies", Fee: "260.00", Category: "Certifications and Copies" },
+    { Title: "Certified True Copy and (2) Machine Copies", Fee: "260.00", Category: "Certifications and Copies" },
     { Title: "Certified Machine Copies", Fee: "30.00", Category: "Certifications and Copies" },
 
     { Title: "Prompt Registration", Fee: "200.00", Category: "Service Fees" },
