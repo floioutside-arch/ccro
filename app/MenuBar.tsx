@@ -123,7 +123,7 @@ export default function MenuBar() {
         {/* Mobile Navigation */}
         <div className="ml-auto md:hidden">
           <Sheet>
-            <SheetTrigger asChild>
+            <SheetTrigger>
               <Button
                 variant="outline"
                 size="icon"
@@ -187,7 +187,7 @@ export default function MenuBar() {
                     const active = pathname === item.href
 
                     return (
-                      <SheetClose asChild key={item.href}>
+                      <SheetClose key={item.href}>
                         <Link
                           href={item.href}
                           className={`group flex items-center gap-3 rounded-2xl border p-3.5 transition-all
