@@ -19,7 +19,7 @@ export default function page() {
         "Barangay Certification - Proof of Residency",
         "National Id",
         "Recent 2X2 unedited front facing photo (white background, with name tag)",
-        "Documentary evidence showing full details",
+        "Any Documentary evidence showing full details",
         "Affidavit of two disinterested person",
         "SPA, if another person and Id of the owner and the requester.",
         "Non-Marital Child - Sworn statement",
