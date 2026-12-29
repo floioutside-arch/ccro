@@ -39,7 +39,7 @@ type RequirementsType = {
 const requirements: RequirementsType[] = [
    {
     Title: "Normal Birth Registration - Timely",
-    Description: "Documentary requirements for the timely registration of birth.",
+    Description: "Documentary requirements for the timely registration.",
     Category: "Birth Registration",
     Icon: Baby,
     Color: "blue",
