@@ -39,13 +39,12 @@ export default function Page() {
     { Title: "Special Marriage Solemnization Fee (Non-Working Days)", Fee: "4,500.00", Category: "Marriage Services" },
     { Title: "Additional Witness for Marriage Solemnized by City Mayor", Fee: "150.00", Category: "Marriage Services" },
 
-    { Title: "Conversion to Islam", Fee: "400.00", Category: "Legal Instruments" },
-    { Title: "Legitimation", Fee: "400.00 - 500.00", Category: "Legal Instruments" },
-    { Title: "Court Decree/Orders - Special Proceedings", Fee: "500.00 - 650.00", Category: "Legal Instruments" },
-    { Title: "Court Decree/Orders - Civil Cases", Fee: "1,000.00", Category: "Legal Instruments" },
-    { Title: "Naturalization", Fee: "1,500.00", Category: "Legal Instruments" },
-    { Title: "Election of Filipino Citizenship", Fee: "2,000.00", Category: "Legal Instruments" },
-    { Title: "Legal Instruments", Fee: "250.00 - 300.00", Category: "Legal Instruments" },
+    { Title: "Conversion to Islam", Fee: "400.00", Category: "Others" },
+    { Title: "Court Decree/Orders - Special Proceedings", Fee: "500.00 - ₱650.00", Category: "Others" },
+    { Title: "Court Decree/Orders - Civil Cases", Fee: "1,000.00", Category: "Others" },
+    { Title: "Naturalization", Fee: "1,500.00", Category: "Others" },
+    { Title: "Election of Filipino Citizenship", Fee: "2,000.00", Category: "Others" },
+    { Title: "Legal Instruments", Fee: "250.00 - ₱300.00", Category: "Others" },
 
     { Title: "Certified True Copy", Fee: "200.00", Category: "Certifications and Copies" },
     { Title: "Certified True Copy and Machine Copies", Fee: "260.00", Category: "Certifications and Copies" },
@@ -56,7 +55,8 @@ export default function Page() {
     { Title: "Out-of-Town Registration", Fee: "450.00", Category: "Service Fees" },
     { Title: "Parental Consent / Advice", Fee: "350.00", Category: "Service Fees" },
     { Title: "Filing of Supplemental Report", Fee: "350.00", Category: "Service Fees" },
-    { Title: "Correction Filing Fee", Fee: "1,000.00 - 3,000.00", Category: "Service Fees" },
+    { Title: "Correction Filing Fee", Fee: "1,000.00 - ₱3,000.00", Category: "Service Fees" },
+    { Title: "Legitimation", Fee: "400.00 - 500.00", Category: "Service Fees" },
     { Title: "Loading of Annotated Document", Fee: "450.00", Category: "Service Fees" },
   ]
 
