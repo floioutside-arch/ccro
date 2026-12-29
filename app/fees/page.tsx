@@ -69,7 +69,7 @@ export default function Page() {
       description: "Marriage license applications and solemnization.",
     },
     {
-      name: "Legal Instruments",
+      name: "Others",
       icon: Scale,
       description: "Legitimation, court orders, and other legal instruments.",
     },
