@@ -32,8 +32,8 @@ type FeesType = {
 
 export default function Page() {
   const fees: FeesType[] = [
-    { Title: "Application for Marriage License - Both Bislig Residents", Fee: "750.00", Category: "Marriage Services" },
-    { Title: "Application for Marriage License - One Bislig Resident", Fee: "850.00", Category: "Marriage Services" },
+    { Title: "Application for Marriage License - Both Residents", Fee: "750.00", Category: "Marriage Services" },
+    { Title: "Application for Marriage License - One Resident", Fee: "850.00", Category: "Marriage Services" },
     { Title: "Application for Marriage License - Foreigner", Fee: "2,500.00", Category: "Marriage Services" },
     { Title: "Marriage Solemnization Fee", Fee: "750.00", Category: "Marriage Services" },
     { Title: "Special Marriage Solemnization Fee (Non-Working Days)", Fee: "4,500.00", Category: "Marriage Services" },
@@ -104,8 +104,7 @@ export default function Page() {
 
         <p className="mx-auto max-w-xl text-sm leading-relaxed text-muted-foreground md:text-base">
           View the applicable fees for various civil registration
-          services offered by the City Civil Registry Office of
-          Bislig City.
+          services offered by the City Civil Registry Office
         </p>
       </div>
 
@@ -216,7 +215,7 @@ export default function Page() {
             reference only. Actual charges may vary depending on
             the nature of the transaction, applicable regulations,
             and individual circumstances. Please coordinate with
-            the City Civil Registry Office of Bislig City to verify
+            the City Civil Registry Office to verify
             the current fees before making any payment.
           </p>
         </div>

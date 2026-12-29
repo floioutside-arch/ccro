@@ -405,7 +405,7 @@ export default function Page() {
           City Civil Registry Office
         </p>
         <p className="text-xs text-muted-foreground">
-          Bislig City, Surigao del Sur
+          Your public servant
         </p>
       </footer>
     </main>
