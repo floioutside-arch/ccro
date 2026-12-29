@@ -166,7 +166,9 @@ export default function Page() {
           </div>
 
           <div className="text-sm font-medium text-blue-700">
-            City Civil Registrar Office
+            <a href="https://www.facebook.com/LCRBisligCity" target="_blank" rel="noopener noreferrer">
+              City Civil Registrar Office
+            </a>
           </div>
         </div>
       </section>
