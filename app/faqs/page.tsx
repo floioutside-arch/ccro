@@ -1,50 +1,262 @@
+
+"use client"
+
+import { useState } from "react"
+
 import {
   Card,
+  CardContent,
   CardDescription,
   CardHeader,
   CardTitle,
 } from "@/components/ui/card"
 
-type faqsTypes = {
-  Title: string,
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion"
+
+import { Input } from "@/components/ui/input"
+import { Badge } from "@/components/ui/badge"
+
+import {
+  Search,
+  HelpCircle,
+  Clock,
+  FileText,
+  Wallet,
+  ShieldCheck,
+  Info,
+} from "lucide-react"
+
+type FaqType = {
+  Title: string
   Answer: string
+  Category: string
+  Icon: React.ElementType
 }
 
-export default function page() {
-    const faqs : faqsTypes[] = [
+export default function Page() {
+  const faqs: FaqType[] = [
     {
-      Title: "Normal vs BRAP Late Birth Registration",
-      Answer:"Normal Late Birth Registration follows the regular registration procedure for individuals whose births were not registered within the prescribed period. It generally requires supporting documents from both parents, including their valid identification cards (IDs), subject to the applicable documentary requirements. The application is also subject to a mandatory 10-day posting period at the Local Civil Registry Office before registration can proceed. Once all requirements are complete and in order, the application can generally be processed within a shorter period. BRAP (Birth Registration Assistance Program) provides an alternative registration process for qualified individuals who may have difficulty complying with certain documentary requirements under the regular procedure. Unlike normal late registration, BRAP does not require supporting documents from both parents, such as the valid IDs of both parents, under its applicable requirements. However, the processing period is considerably longer and may take a minimum of one (1) year before the birth is officially registered, provided that there are no problems, deficiencies, or inconsistencies in the submitted supporting documents that would require further verification or correction. In summary, Normal Late Birth Registration generally requires more supporting documents from both parents but has a shorter processing period and a 10-day posting requirement, whereas BRAP offers more flexibility in documentary requirements but involves a much longer processing period of at least one year."
+      Title: "What is the difference between Normal Late Registration and BRAP?",
+      Category: "Birth Registration",
+      Icon: FileText,
+      Answer: `NORMAL LATE BIRTH REGISTRATION
+
+This follows the regular procedure for individuals whose births were not registered within the prescribed period.
+
+Generally, applicants must submit the required supporting documents, which may include valid identification cards of both parents, depending on the applicable requirements.
+
+A mandatory 10-day posting period at the Local Civil Registry Office is required before registration can proceed.
+
+Once all documentary requirements and verification procedures are completed, processing is generally shorter compared to BRAP.
+
+BIRTH REGISTRATION ASSISTANCE PROGRAM (BRAP)
+
+BRAP provides an alternative registration process for qualified individuals who may have difficulty complying with certain documentary requirements under the regular late registration procedure.
+
+Under applicable BRAP guidelines, some documentary requirements may be different from those required for regular late registration, including requirements involving the parents' identification documents.
+
+However, BRAP involves additional verification and coordination between concerned Local Civil Registry Offices and PSA offices. Processing may take at least one (1) year, provided that there are no deficiencies, inconsistencies, or other issues requiring further verification.
+
+IN SUMMARY
+
+Normal Late Registration generally has a shorter processing period but may require more supporting documents. BRAP offers an alternative process for qualified applicants but generally involves a considerably longer processing period.`,
     },
     {
-      Title: "Why do you need to pay 150 upfront?",
-      Answer: "An upfront payment of ₱150.00 is required to cover the mailing and delivery of the registered documents to the Philippine Statistics Authority (PSA). This amount is intended to cover the shipping or courier expenses necessary to transmit the documents to the PSA for processing and issuance of the corresponding PSA copy."
+      Title: "Why is an upfront payment of ₱150.00 required?",
+      Category: "Fees and Payments",
+      Icon: Wallet,
+      Answer: `The ₱150.00 upfront payment collected by our office is intended to cover the mailing and delivery expenses associated with transmitting the registered documents to the Philippine Statistics Authority (PSA).
+
+These documents must be physically transmitted through the appropriate channels for the succeeding processing and registration procedures.
+
+Please note that this amount refers to the applicable mailing or delivery charge collected by the office. It should not automatically be considered a PSA certification fee or a guarantee of registration.
+
+For confirmation of the current amount and applicable payment requirements, please coordinate with the City Civil Registry Office.`,
     },
     {
-      Title: "Why BRAP (Birth Registration Assistance Program) takes too long?",
-      Answer:"BRAP takes considerably longer because the application documents must pass through several offices and undergo multiple stages of verification, transmission, and registration. The process begins when the originating Local Civil Registry Office sends the documents to the Regional Office, which then forwards them to the PSA Central Office in Manila for verification. Once the verification is completed, Manila sends the Omnibus Certification through email as an attachment instead of issuing the usual PSA Negative Certification. The remaining physical documents are then mailed to proceed with the next stages of processing. Afterward, the documents are sent back to the Regional Office, which forwards them to the Local Civil Registry Office of the place of birth for the required posting and actual registration. Once the registration is completed, the documents must again be mailed back to the Regional Office. They then undergo another round of transmission between the concerned Regional Offices before finally being returned to the originating Local Civil Registry Office. Because of these multiple transfers, mailing procedures, verification processes, and the required posting and registration at the place of birth, BRAP naturally takes a longer time to complete. This is why the process may take at least one (1) year, provided that there are no issues or deficiencies in the supporting documents."
+      Title: "Why does BRAP take so long to process?",
+      Category: "Processing Time",
+      Icon: Clock,
+      Answer: `BRAP takes considerably longer because applications undergo several stages of verification, document transmission, and registration involving different government offices.
+
+The process generally involves the following stages:
+
+1. The originating Local Civil Registry Office prepares and transmits the application documents to the concerned PSA Regional Office.
+
+2. The Regional Office forwards the documents to the PSA Central Office in Manila for verification.
+
+3. After verification, the required certification or verification result is issued through the prescribed communication channels.
+
+4. The remaining physical documents are transmitted to the concerned Regional Office and subsequently forwarded to the Local Civil Registry Office where the birth occurred.
+
+5. The receiving Local Civil Registry Office conducts the required posting and registration procedures.
+
+6. After registration, the documents are transmitted back through the appropriate offices for the completion of the process.
+
+Because of these multiple transfers, verification procedures, and registration requirements, BRAP may take at least one (1) year to complete.
+
+This estimated processing period assumes that the submitted documents are complete and do not require additional verification or correction.
+
+Applicants are advised to keep their contact information updated and coordinate with the originating Local Civil Registry Office for status updates.`,
     },
     {
-      Title: "Why has Birth Registration become more Difficult compared to previous years?",
-      Answer:"Birth registration has become more stringent compared to previous years, largely due to the controversy involving Alice Guo, which exposed vulnerabilities in the civil registration system. As a result, the PSA strengthened its verification procedures and documentary requirements to prevent fraudulent registrations and protect the integrity of Philippine civil registry records. Consequently, late birth registration now involves stricter validation, additional verification, and longer processing times."
+      Title: "Why have birth registration requirements become stricter?",
+      Category: "Policies and Requirements",
+      Icon: ShieldCheck,
+      Answer: `Birth registration procedures have become more stringent due to the continuing efforts of the Philippine Statistics Authority (PSA) to strengthen the integrity and reliability of civil registry records.
+
+Public concerns involving fraudulent birth registrations and identity verification, including issues brought to attention by the Alice Guo controversy, highlighted the importance of stronger safeguards in the civil registration system.
+
+As a result, verification procedures and documentary requirements have received greater attention to help prevent fraudulent registrations, protect personal identities, and ensure that civil registry records are accurate and reliable.
+
+Consequently, applicants may encounter additional document verification, stricter validation procedures, and longer processing periods, particularly for delayed or late birth registration.
+
+These measures are intended to protect the integrity of official civil registry records and ensure that registrations comply with applicable laws and regulations.`,
     },
   ]
+
+  const [search, setSearch] = useState("")
+
+  const filteredFaqs = faqs.filter((faq) =>
+    `${faq.Title} ${faq.Answer} ${faq.Category}`
+      .toLowerCase()
+      .includes(search.toLowerCase())
+  )
+
   return (
-    <div className="flex flex-col flex-1 mx-auto mt-5  gap-4">
-      {faqs.map((r, i) => (
-        <div key={i} className="w-80 md:w-180 h-100">
-          <Card className="flex flex-col h-full">
-            <CardHeader className="flex flex-col h-full min-h-0">
-              <CardTitle className="text-center">
-                {r.Title}
-              </CardTitle>
-              <CardDescription className="text-justify overflow-auto w-full">
-                {r.Answer}
-              </CardDescription>
-            </CardHeader>
-          </Card>
+    <main className="mx-auto w-full max-w-4xl flex-1 space-y-6 px-4 py-8 md:py-12">
+
+      {/* Page Heading */}
+      <div className="space-y-3 text-center">
+        <div className="mx-auto flex size-14 items-center justify-center rounded-full bg-primary/10 text-primary">
+          <HelpCircle className="size-7" />
         </div>
-      ))}
-    </div>
+
+        <h1 className="text-2xl font-bold tracking-tight md:text-3xl">
+          Frequently Asked Questions
+        </h1>
+
+        <p className="mx-auto max-w-xl text-sm leading-relaxed text-muted-foreground md:text-base">
+          Find answers to common questions about birth registration,
+          documentary requirements, processing periods, and related
+          civil registration services.
+        </p>
+      </div>
+
+      {/* Search */}
+      <Card>
+        <CardContent className="space-y-3 pt-6">
+          <div className="relative">
+            <Search className="absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
+
+            <Input
+              placeholder="Search frequently asked questions..."
+              className="pl-9"
+              value={search}
+              onChange={(e) => setSearch(e.target.value)}
+            />
+          </div>
+
+          <p className="text-xs text-muted-foreground">
+            Showing {filteredFaqs.length} of {faqs.length} questions
+          </p>
+        </CardContent>
+      </Card>
+
+      {/* FAQ List */}
+      <Card>
+        <CardHeader>
+          <CardTitle className="text-lg">
+            Common Questions
+          </CardTitle>
+          <CardDescription>
+            Select a question to view its corresponding answer.
+          </CardDescription>
+        </CardHeader>
+
+        <CardContent>
+          {filteredFaqs.length > 0 ? (
+            <Accordion className="w-full">
+              {filteredFaqs.map((faq, index) => {
+                const Icon = faq.Icon
+
+                return (
+                  <AccordionItem
+                    key={faq.Title}
+                    value={`faq-${index}`}
+                  >
+                    <AccordionTrigger className="gap-3 py-5 text-left hover:no-underline">
+                      <div className="flex min-w-0 items-start gap-3">
+                        <div className="mt-0.5 flex size-9 shrink-0 items-center justify-center rounded-md bg-primary/10 text-primary">
+                          <Icon className="size-4" />
+                        </div>
+
+                        <div className="min-w-0 space-y-1.5">
+                          <span className="block text-sm font-semibold leading-relaxed">
+                            {faq.Title}
+                          </span>
+
+                          <Badge
+                            variant="secondary"
+                            className="text-[10px] font-normal"
+                          >
+                            {faq.Category}
+                          </Badge>
+                        </div>
+                      </div>
+                    </AccordionTrigger>
+
+                    <AccordionContent>
+                      <div className="border-l-2 border-primary/20 py-2 pl-4 text-sm leading-7 text-muted-foreground whitespace-pre-line">
+                        {faq.Answer}
+                      </div>
+                    </AccordionContent>
+                  </AccordionItem>
+                )
+              })}
+            </Accordion>
+          ) : (
+            <div className="flex flex-col items-center justify-center gap-3 py-12 text-center">
+              <Search className="size-8 text-muted-foreground/50" />
+
+              <div className="space-y-1">
+                <p className="font-medium">
+                  No questions found
+                </p>
+                <p className="text-sm text-muted-foreground">
+                  Try searching using different keywords.
+                </p>
+              </div>
+            </div>
+          )}
+        </CardContent>
+      </Card>
+
+      {/* Disclaimer */}
+      <div className="flex gap-3 rounded-lg border bg-muted/40 p-4">
+        <Info className="mt-0.5 size-5 shrink-0 text-muted-foreground" />
+
+        <div className="space-y-1">
+          <p className="text-sm font-semibold">
+            Please be advised
+          </p>
+
+          <p className="text-xs leading-relaxed text-muted-foreground">
+            The answers provided are for general information and
+            guidance only. Documentary requirements, fees, and
+            processing periods may change depending on applicable
+            PSA guidelines and individual circumstances. For
+            official confirmation and assistance, please visit
+            or contact the City Civil Registry Office.
+          </p>
+        </div>
+      </div>
+
+    </main>
   )
 }
